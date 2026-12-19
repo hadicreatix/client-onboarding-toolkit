@@ -1,0 +1,13 @@
+Phase,Task,Owner,Dependencies,Status
+Pre-Kickoff,Countersign working agreement,Account Manager,Final Contract,Completed
+Pre-Kickoff,Transmit retainer invoice,Finance Manager,Executed Agreement,Completed
+Pre-Kickoff,Verify retainer payment received,Finance Manager,Retainer Invoice,Pending
+Asset Gathering,Distribute client intake questionnaire,Project Lead,Verified Payment,Pending
+Asset Gathering,Create dedicated project asset drive,Technical Lead,Contract Execution,Pending
+Asset Gathering,Request credential delegation via secure manager,Technical Lead,Client Intake,Pending
+Alignment,Audit returned questionnaire for missing details,Project Lead,Completed Questionnaire,Pending
+Alignment,Schedule kickoff video sync,Project Lead,Questionnaire Audit,Pending
+Alignment,Produce kickoff agenda and slide deck,Project Lead,Questionnaire Audit,Pending
+Execution Setup,Configure project board sprints and milestones,Project Lead,Kickoff Sync,Pending
+Execution Setup,Grant client view access to kanban board,Project Lead,Board Configuration,Pending
+Execution Setup,Issue milestone zero kickoff summary,Account Manager,Kickoff Sync,Pending
